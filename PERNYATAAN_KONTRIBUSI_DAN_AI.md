@@ -1,7 +1,7 @@
 # Pernyataan Kontribusi Individual dan Penggunaan AI Generatif
 
 ## 1. Identitas Penulis & Kesepakatan Kontribusi Akademik
-- **Penulis 1 (Mahasiswa):** Muhammad Faiz Al Asy'ari (`[Isi NIM]`, Program Studi Informatika, Fakultas Sains dan Teknologi, Universitas Islam Negeri Sultan Maulana Hasanuddin Banten)
+- **Penulis 1 (Mahasiswa):** Muhammad Faiz Al Asy'ari (241730081, Program Studi Informatika, Fakultas Sains dan Teknologi, Universitas Islam Negeri Sultan Maulana Hasanuddin Banten)
   - *Kontribusi:* Perumusan masalah dan pertanyaan riset, pencarian dan audit dataset, perancangan pipeline preprocessing bebas leakage, eksekusi eksperimen 5-fold Stratified CV, hyperparameter tuning, evaluasi test set satu kali, audit kesalahan subkelompok, pembuatan seluruh visualisasi, penulisan draf artikel (`.docx` dan `.pdf`), serta perakitan paket reproducibility.
 - **Penulis 2 (Dosen Pembimbing / Korespondensi):** Ahmad Tabrani (Universitas Islam Negeri Sultan Maulana Hasanuddin Banten, `ahmad.tabrani@uinbanten.ac.id`)
   - *Kontribusi:* Pengarahan kerangka metodologi pembelajaran mesin, penetapan standar reproducibility dan integritas eksperimen, penelaahan substansi ilmiah, serta persetujuan akhir urutan penulis dan manuskrip sebelum submission ke jurnal SINTA 4.
